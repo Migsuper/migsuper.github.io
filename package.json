@@ -1,0 +1,10 @@
+{
+  "name": "carlos-miguel-yamio-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive, purple-themed personal portfolio for Carlos Miguel Yamio.",
+  "scripts": {
+    "start": "node server.cjs",
+    "check": "node --check site.js && node --check theme-init.js && node --check server.cjs"
+  }
+}

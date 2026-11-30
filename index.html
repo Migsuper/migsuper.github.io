@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4B267A">
+  <meta name="description" content="The personal portfolio of Carlos Miguel Yamio, an aspiring IT professional and BS Information Systems student exploring web development and UI/UX design.">
+  <title>Carlos Miguel Yamio — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="yami-logo-transparent.png" type="image/png">
+  <script src="theme-init.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="interactions.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 20"/></symbol>
+    <symbol id="palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1a2 2 0 0 0 1-3.7 1.6 1.6 0 0 1 1-2.8h2a4 4 0 0 0 4-4A8.5 8.5 0 0 0 12 3Z"/><circle cx="7" cy="11" r=".7"/><circle cx="10" cy="7" r=".7"/><circle cx="15" cy="7.5" r=".7"/></symbol>
+    <symbol id="layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11a8 8 0 0 1-8 8H7l-4 3V11a9 9 0 0 1 18 0Z"/><path d="M7 10h10M7 14h6"/></symbol>
+    <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 18h6m-6 3h6M8 14a7 7 0 1 1 8 0l-1 3H9Z"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="adapt" viewBox="0 0 24 24"><path d="M20 7a9 9 0 0 0-15-1L3 9m0-6v6h6M4 17a9 9 0 0 0 15 1l2-3m0 6v-6h-6"/></symbol>
+    <symbol id="graduate" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 3v6a11 11 0 0 0 12 0v-6m4-3v8"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 0 1-10-10A9 9 0 1 0 21 13Z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <nav class="nav-shell container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Carlos Miguel Yamio, home"><img class="brand-image" src="yami-logo-transparent.png" width="162" height="187" alt="YAMI logo"></a>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home" aria-current="page">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#certificates">Certificates</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions"><a href="#contact" class="nav-cta">Let’s talk <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false"><svg class="icon theme-moon" aria-hidden="true"><use href="#moon"/></svg><svg class="icon theme-sun" aria-hidden="true"><use href="#sun"/></svg></button>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button></div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-anchor" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow"><span class="tiny-star">✦</span> HELLO, WELCOME TO MY PORTFOLIO!</div>
+          <h1 id="hero-title"><span class="hero-greeting">Hi, I’m</span><br><span class="hero-name">Carlos Miguel</span><br><em>Yamio<span class="name-period">.</span></em></h1>
+          <p class="hero-role">Aspiring IT Professional <span>|</span><br class="mobile-break"> BS Information Systems Student</p>
+          <p class="hero-intro">Turning curiosity into meaningful digital experiences.<br class="desktop-break"> Learning, creating, and growing — one idea at a time.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore My Work <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="button button-outline" href="#contact">Get In Touch <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          </div>
+          <div class="hero-footnote"><span class="status-dot"></span> A curious mind. A creative heart. A future in tech.</div>
+        </div>
+        <div class="hero-visual" aria-label="Profile photo of Carlos Miguel Yamio">
+          <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+          <span class="visual-star star-one" aria-hidden="true">✦</span><span class="visual-star star-two" aria-hidden="true">✧</span>
+          <div class="portrait-frame"><img src="profile-photo.png" width="480" height="480" alt="Portrait of Carlos Miguel Yamio"></div>
+          <div class="floating-tag code-tag"><span class="tag-icon"><svg class="icon" aria-hidden="true"><use href="#code"/></svg></span><div><strong>Building with purpose</strong><small>A little code, a lot of curiosity.</small></div></div>
+          <div class="floating-tag design-tag"><span class="tag-icon"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg></span><span>Creative by nature</span></div>
+          <div class="visual-caption"><span class="caption-line"></span> THE PERSON BEHIND THE PIXELS</div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><a class="scroll-cue" href="#about"><span class="scroll-icon"><span></span></span> Scroll to get to know me</a><span class="hero-bottom-note">THOUGHTFULLY MADE. ALWAYS EVOLVING.</span></div>
+    </section>
+
+    <div class="interest-strip" aria-label="Interests"><div class="container"><span>Technology</span><span class="strip-star">✦</span><span>Creativity</span><span class="strip-star">✦</span><span>Human-centered design</span><span class="strip-star">✦</span><span>Continuous learning</span><span class="strip-star">✦</span></div></div>
+
+    <section class="section section-anchor about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">01 / A LITTLE ABOUT ME</span><h2 id="about-title">More than just <em>a student.</em></h2><p>A blend of curiosity, creativity, and a love for what’s possible.</p></div>
+        <div class="about-grid">
+          <div class="about-art reveal"><div class="about-image-wrap"><img src="profile-photo.png" width="480" height="480" alt="Carlos Miguel Yamio" loading="lazy"></div><span class="about-spark" aria-hidden="true">✧</span><div class="about-sticker"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><span>Always learning.<br><strong>Always becoming.</strong></span></div><p class="image-note">A space for my story.</p></div>
+          <div class="about-copy reveal"><h3>Hey there! I'm Miguel <span aria-hidden="true">✦</span></h3><p>I’m a BS Information Systems student and an aspiring IT professional, discovering the sweet spot where technology meets creativity.</p><p>I’m interested in building websites that don’t just look good — they feel intuitive and serve a purpose. HTML, CSS, and UI/UX design are where I’m starting, with plenty more to explore along the way.</p><p>My goal? To keep growing into a thoughtful IT professional who turns ideas into useful, people-first digital experiences.</p>
+            <div class="about-mini-grid"><div><svg class="icon" aria-hidden="true"><use href="#graduate"/></svg><span>MY FOUNDATION</span><strong>Information Systems</strong></div><div><svg class="icon" aria-hidden="true"><use href="#bulb"/></svg><span>MY DIRECTION</span><strong>Technology + creativity</strong></div></div>
+            <div class="interest-chips"><span>Web design</span><span>Creative exploration</span><span>Learning new things</span></div><p class="personal-note"><span>BEYOND THE SCREEN</span>A space for my hobbies and everyday inspirations — more of my story coming soon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-anchor skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading heading-row reveal"><div><span class="eyebrow">02 / MY TOOLKIT</span><h2 id="skills-title">Skills that bring<br>ideas <em>to life.</em></h2></div><p>The tools I’m learning and the human skills<br class="desktop-break"> that make all the difference.</p></div>
+        <div class="skill-tabs reveal" role="tablist" aria-label="Skill categories"><button id="technical-tab" role="tab" aria-selected="true" aria-controls="technical-panel" data-tab="technical-panel">Technical skills <span>03</span></button><button id="soft-tab" role="tab" aria-selected="false" aria-controls="soft-panel" tabindex="-1" data-tab="soft-panel">Soft skills <span>06</span></button></div>
+        <div class="technical-grid skill-panel reveal" id="technical-panel" role="tabpanel" aria-labelledby="technical-tab">
+          <article class="skill-card"><div class="skill-card-top"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#code"/></svg></span><span class="skill-number">01</span></div><h3>HTML</h3><p>Giving ideas structure with clean, meaningful markup and accessible foundations.</p><div class="skill-learning"><span>Learning &amp; practicing</span><span class="learning-spark" aria-hidden="true">✦</span><div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div></div><div class="skill-footer"><span>Structure & semantics</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></div></article>
+          <article class="skill-card"><div class="skill-card-top"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#palette"/></svg></span><span class="skill-number">02</span></div><h3>CSS</h3><p>Bringing the details to life with responsive layouts, expressive styling, and thoughtful motion.</p><div class="skill-learning"><span>Learning &amp; practicing</span><span class="learning-spark" aria-hidden="true">✦</span><div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div></div><div class="skill-footer"><span>Style & responsiveness</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></div></article>
+          <article class="skill-card"><div class="skill-card-top"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#layout"/></svg></span><span class="skill-number">03</span></div><h3>UI/UX Design</h3><p>Exploring experiences that balance beautiful interfaces with clarity and ease of use.</p><div class="skill-learning"><span>Learning &amp; practicing</span><span class="learning-spark" aria-hidden="true">✦</span><div class="skill-bar" aria-hidden="true"><span class="skill-bar-fill"></span></div></div><div class="skill-footer"><span>Empathy & visual design</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></div></article>
+        </div>
+        <div class="soft-grid skill-panel" id="soft-panel" role="tabpanel" aria-labelledby="soft-tab" hidden>
+          <article class="soft-card"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg></span><div><h3>Communication</h3><p>Sharing ideas clearly and listening with intention.</p></div></article>
+          <article class="soft-card"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#people"/></svg></span><div><h3>Teamwork</h3><p>Growing together through collaboration.</p></div></article>
+          <article class="soft-card"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#bulb"/></svg></span><div><h3>Problem Solving</h3><p>Breaking challenges into thoughtful next steps.</p></div></article>
+          <article class="soft-card"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg></span><div><h3>Creativity</h3><p>Finding new perspectives and fresh possibilities.</p></div></article>
+          <article class="soft-card"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#clock"/></svg></span><div><h3>Time Management</h3><p>Making space for what matters, one priority at a time.</p></div></article>
+          <article class="soft-card"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#adapt"/></svg></span><div><h3>Adaptability</h3><p>Staying curious and open to change.</p></div></article>
+        </div>
+        <p class="skills-note reveal"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg> Not a finished toolkit. A growing one. Bars celebrate ongoing learning, not proficiency scores.</p>
+      </div>
+    </section>
+
+    <section class="section section-anchor projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container"><div class="section-heading heading-row reveal"><div><span class="eyebrow">03 / IDEAS IN THE MAKING</span><h2 id="projects-title">A little creativity.<br>A lot of <em>possibility.</em></h2></div><p>Concept explorations for my future portfolio.<br class="desktop-break"> A preview of what I’d love to build.</p></div>
+        <div class="projects-grid">
+          <article class="project-card reveal"><button class="project-image project-lilac" data-project="portfolio" aria-label="View Personal Portfolio concept"><div class="mock-browser"><div class="mock-toolbar"><i></i><i></i><i></i><span>carlos / portfolio</span></div><div class="portfolio-mock"><div><span class="mock-label">A LITTLE INTRODUCTION</span><strong>Designing my<br><em>next chapter.</em></strong><span class="mock-button">Explore my world ↗</span></div><div class="mock-portrait"><img src="profile-photo.png" alt="" loading="lazy" width="120" height="120"></div></div><div class="mock-bottom"><span>CURIOUS MIND</span><span>CREATIVE HEART</span><span>FUTURE IN TECH</span></div></div><span class="project-open"><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span></button><div class="project-info"><div class="project-meta"><span>WEB DEVELOPMENT</span><span>CONCEPT</span></div><h3><button data-project="portfolio">Personal Portfolio <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button></h3><p>A thoughtful digital home for a growing creative journey.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive design</span></div></div></article>
+          <article class="project-card reveal"><button class="project-image project-dark" data-project="dashboard" aria-label="View Student Dashboard concept"><div class="dashboard-mock"><div class="dash-sidebar"><span class="dash-logo">bloom<span>✦</span></span><span class="dash-active">▦ &nbsp; Overview</span><span>◷ &nbsp; Schedule</span><span>▤ &nbsp; My tasks</span><span>⚙ &nbsp; Settings</span><div class="dash-side-bottom">A little progress,<br>every day.</div></div><div class="dash-main"><div class="dash-head">Good morning, Carlos <span>✦</span></div><p>Let’s make today a little brighter.</p><div class="dash-stat-row"><div><small>YOUR FOCUS</small><strong>Keep growing.</strong></div><div><small>TODAY’S TASKS</small><strong>03 <span>to do</span></strong></div></div><div class="dash-tasks"><span>YOUR LITTLE WINS</span><div><i class="checked">✓</i> Explore a new idea <small>DONE</small></div><div><i></i> Work on a design <small>TODAY</small></div><div><i></i> Learn something new <small>TODAY</small></div></div></div></div><span class="project-open"><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span></button><div class="project-info"><div class="project-meta"><span>UI/UX EXPLORATION</span><span>CONCEPT</span></div><h3><button data-project="dashboard">Student Dashboard <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button></h3><p>A calmer, friendlier way to organize student life.</p><div class="project-tags"><span>UI/UX</span><span>Interface design</span><span>Student experience</span></div></div></article>
+        </div><div class="project-disclaimer reveal"><span class="status-dot"></span> These are illustrative concepts, not completed client or academic projects. Real work will find its home here.</div>
+      </div>
+    </section>
+
+    <section class="section section-anchor education-section" id="education" aria-labelledby="education-title"><div class="container education-grid"><div class="section-heading reveal"><span class="eyebrow">04 / THE JOURNEY SO FAR</span><h2 id="education-title">Rooted in learning.<br>Reaching <em>forward.</em></h2><p>Building a foundation for a meaningful future in technology.</p><div class="education-decoration" aria-hidden="true">✳</div></div><div class="education-card reveal"><div class="education-top"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#graduate"/></svg></span><span class="education-status"><span class="status-dot"></span> Currently studying</span></div><span class="eyebrow">BACHELOR’S DEGREE</span><h3>BS Information Systems</h3><p>Connecting technology, people, and processes — and learning how information systems can make a real difference.</p><div class="education-focus"><span>FOCUS AREAS</span><div><span>Information technology</span><span>Systems thinking</span><span>Digital experiences</span></div></div><div class="education-bottom"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><span>Every lesson is a step toward what’s next.</span></div></div></div></section>
+
+    <section class="section section-anchor certificates-section" id="certificates" aria-labelledby="certificates-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">05 / CERTIFICATES</span>
+          <h2 id="certificates-title">Web development <em>certificates.</em></h2>
+        </div>
+        <div class="certificates-grid">
+          <article class="certificate-card reveal">
+            <div class="certificate-top">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#code"/></svg></span>
+              <span class="certificate-date">Completed <time datetime="2026-11-26">November 26, 2026</time></span>
+            </div>
+            <h3>HTML Essentials</h3>
+            <p>Cisco Networking Academy</p>
+            <a class="button button-outline" href="certificates/html-essentials.pdf" target="_blank" rel="noopener" aria-label="View certificate for HTML Essentials (PDF, opens in a new tab)">View certificate <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          </article>
+          <article class="certificate-card reveal">
+            <div class="certificate-top">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#palette"/></svg></span>
+              <span class="certificate-date">Issued <time datetime="2026-11-24">November 24, 2026</time></span>
+            </div>
+            <h3>CSS Essentials</h3>
+            <p>Cisco Networking Academy, in collaboration with JS Institute</p>
+            <a class="button button-outline" href="certificates/css-essentials.pdf" target="_blank" rel="noopener" aria-label="View certificate for CSS Essentials (PDF, opens in a new tab)">View certificate <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-anchor contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div class="contact-copy reveal"><span class="eyebrow">06 / CONTACT ME</span><h2 id="contact-title">Great things start<br>with a simple<br><em>hello.</em><span class="contact-star" aria-hidden="true">✦</span></h2><p>Have an idea, an opportunity, or just want to say hi?<br class="desktop-break"> I’d love to start a conversation.</p><div class="contact-methods" aria-label="Contact details">
+  <a class="contact-method" href="mailto:carlomiguelyamio@gmail.com" aria-label="Email Miguel at carlomiguelyamio@gmail.com"><span class="contact-method-icon"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></span><span class="contact-method-copy"><span class="contact-method-label">EMAIL ADDRESS</span><strong>carlomiguelyamio@gmail.com</strong></span><svg class="icon contact-method-arrow" aria-hidden="true"><use href="#diagonal"/></svg></a>
+  <div class="contact-method contact-method-static"><span class="contact-method-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V2h-3c-3 0-5 2-5 5v2H7v4h3v8"/></svg></span><span class="contact-method-copy"><span class="contact-method-label">FACEBOOK</span><strong>Carlomiguel Yamio</strong></span><span class="contact-method-caption">Say hello</span></div>
+  <a class="contact-method" href="https://github.com/Migsuper" target="_blank" rel="noopener noreferrer" aria-label="View Migsuper on GitHub, opens in a new tab"><span class="contact-method-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 4v-3a3 3 0 0 0-1-2c3-.4 6-1.5 6-6a5 5 0 0 0-1.4-3.5 4.5 4.5 0 0 0-.1-3.5S17.4 2.5 15 4a13 13 0 0 0-6 0C6.6 2.5 5.5 3 5.5 3a4.5 4.5 0 0 0-.1 3.5A5 5 0 0 0 4 10c0 4.5 3 5.6 6 6a3 3 0 0 0-1 2v3"/></svg></span><span class="contact-method-copy"><span class="contact-method-label">GITHUB</span><strong>github.com/Migsuper</strong></span><svg class="icon contact-method-arrow" aria-hidden="true"><use href="#diagonal"/></svg></a>
+</div></div><form class="contact-form reveal" id="contact-form"><div class="form-row"><div class="form-field"><label for="name">Your name</label><input id="name" name="name" placeholder="How should I call you?" autocomplete="name" maxlength="100" required></div><div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required></div></div><div class="form-field"><label for="message">What’s on your mind?</label><textarea id="message" name="message" rows="5" placeholder="Tell me a little about your idea…" maxlength="5000" required></textarea></div><button class="button button-primary form-submit" type="submit">Compose a Message <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button><p class="form-note">Opens your email app with a draft. Review it there before sending.</p><p class="form-status" id="form-status" role="status"></p></form></div></section>
+  </main>
+
+  <a class="floating-back-top" id="floating-back-top" href="#home" aria-label="Back to top of page" tabindex="-1" inert><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand" href="#home" aria-label="Back to home"><img class="brand-image" src="yami-logo-transparent.png" width="162" height="187" alt="YAMI logo"></a><p>Curiosity in every line. Creativity in every pixel.</p><a class="back-top" href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Carlos Miguel Yamio</span><span>Made with intention <span class="footer-heart">♡</span> and a little purple.</span></div></footer>
+
+  <dialog class="detail-dialog" id="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" aria-label="Close project details">×</button><span class="eyebrow" id="dialog-eyebrow">CONCEPT EXPLORATION</span><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-tags" id="dialog-tags"></div><div class="dialog-callout"><svg class="icon" aria-hidden="true"><use href="#bulb"/></svg><p id="dialog-note"></p></div><a class="button button-primary" href="#contact" id="dialog-contact">Let’s talk about ideas <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></dialog>
+  <dialog class="detail-dialog message-dialog" id="message-dialog" aria-labelledby="message-title"><button class="dialog-close" type="button" aria-label="Close message draft">×</button><span class="eyebrow">A CONVERSATION IN THE MAKING</span><h2 id="message-title">Your message is ready.</h2><p>Nothing has been sent. You can copy or download your draft and email it to carlomiguelyamio@gmail.com.</p><pre id="message-preview"></pre><div class="draft-actions"><button class="button button-primary" id="copy-message" type="button">Copy message <svg class="icon" aria-hidden="true"><use href="#check"/></svg></button><button class="button button-outline" id="download-message" type="button">Download draft</button></div><p class="draft-status" id="draft-status" role="status"></p></dialog>
+</body>
+</html>
+
+
+
